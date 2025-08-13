@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rent Property</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Digital Land Exchange</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="seller-form.html">Sell Land</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h1>Upload Rent Listing</h1>
+    <form action="#" method="post" class="land-form" enctype="multipart/form-data">
+
+      <label for="title">Property Title</label>
+      <input type="text" id="title" name="title" placeholder="e.g., Lease Land in Guntur" required/>
+
+      <label for="location">Location</label>
+      <input type="text" id="location" name="location" placeholder="City or Area" required/>
+
+      <label for="rentType">Rent Type</label>
+      <select id="rentType" name="rentType" required>
+        <option value="">-- Select Rent Type --</option>
+        <option value="Lease Land">Lease Land</option>
+        <option value="Rent Building">Rent Building</option>
+      </select>
+
+      <label for="size">Size (in acres or sq ft)</label>
+      <input type="number" id="size" name="size" step="0.1" required/>
+
+      <label for="price">Rent Price (INR per month/year)</label>
+      <input type="number" id="price" name="price" required/>
+
+      <label for="duration">Rent Duration (months/years)</label>
+      <input type="text" id="duration" name="duration" placeholder="e.g., 6 months, 1 year" />
+
+      <label for="description">Description</label>
+      <textarea id="description" name="description" rows="4" placeholder="Brief description"></textarea>
+
+      <label for="email">Contact Email</label>
+      <input type="email" id="email" name="email" required/>
+
+      <label for="image">Upload Image</label>
+      <input type="file" id="image" name="image" accept="image/*"/>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    © 2025 Digital Land Exchange. All rights reserved.
+  </footer>
+
+</body>
+</html>

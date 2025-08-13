@@ -1,0 +1,111 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Land Exchange</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Digital Land Exchange</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="seller-form.html">Sell Land</a>
+      <a href="rent-form.html">Rent Property</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Buy, Sell, and Lease Land Digitally</h1>
+    <p>Secure and transparent land exchange using digital documents.</p>
+    <a href="#listings"><button>Explore Listings</button></a>
+  </section>
+
+  <section class="filters">
+    <input type="text" placeholder="Search by location..." />
+    <select id="typeFilter">
+      <option>All Types</option>
+      <option>Buy</option>
+      <option>Sell</option>
+      <option>Lease</option>
+      <option>Rent - Lease Land</option>
+      <option>Rent - Building</option>
+    </select>
+
+    <select>
+      <option>Sort by Size</option>
+      <option>Small to Large</option>
+      <option>Large to Small</option>
+    </select>
+  </section>
+
+  <section class="land-list" id="listings">
+    <h2>Available Lands</h2>
+    <div class="cards">
+
+      <div class="card" data-type="Sell" data-size="2">
+        <img src="land1.jpg" alt="Land Image" />
+        <h3>Plot 1 - Vijayawada</h3>
+        <p>2 acres</p>
+        <a href="land-details.html"><button>View Details</button></a>
+      </div>
+
+      <div class="card" data-type="Sell" data-size="1.2">
+        <img src="land2.jpg" alt="Land Image" />
+        <h3>Plot 2 - Guntur</h3>
+        <p>1.2 acres</p>
+        <a href="land-details.html"><button>View Details</button></a>
+      </div>
+
+      <div class="card" data-type="Sell" data-size="3">
+        <img src="land3.jpg" alt="Land Image" />
+        <h3>Plot 3 - Tenali</h3>
+        <p>3 acres</p>
+        <a href="land-details.html"><button>View Details</button></a>
+      </div>
+
+      <div class="card" data-type="Sell" data-size="5">
+        <img src="land4.jpg" alt="Land Image" />
+        <h3>Plot 4 - Nellore</h3>
+        <p>5 acres</p>
+        <a href="land-details.html"><button>View Details</button></a>
+      </div>
+
+      <div class="card" data-type="Sell" data-size="0.1">
+        <img src="land5.jpg" alt="Land Image" />
+        <h3>Plot 5 - Ongole</h3>
+        <p>10 cents</p>
+        <a href="land-details.html"><button>View Details</button></a>
+      </div>
+
+      <div class="card" data-type="Sell" data-size="0.08">
+        <img src="land6.jpg" alt="Land Image" />
+        <h3>Plot 6 - Tirupati</h3>
+        <p>8 cents</p>
+        <a href="land-details.html"><button>View Details</button></a>
+      </div>
+
+      <div class="card" data-type="Rent - Lease Land" data-size="2">
+        <h3>Lease Land in Guntur</h3>
+        <p>2 acres</p>
+      </div>
+
+      <div class="card" data-type="Rent - Building" data-size="1.5">
+        <h3>Building for Rent in Vijayawada</h3>
+        <p>1500 sq ft</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    © 2025 Digital Land Exchange. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
